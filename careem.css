@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background-color: rgb(1, 32, 1);
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav_links ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.nav_logo img {
+    filter: brightness(0) invert(50);
+}
+
+.nav_links ul select {
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+.nav_links ul select option {
+    color: black;
+}
+
+
+/* hero section */
+
+.hero_section {
+    /* background-color: lightgreen; */
+
+    background-image: url("https://careem-public-web-media.media.careem.com/dubai_careem_green_final_1_5ec6948c2d.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    position: relative;
+}
+
+.hero_main {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero_main p {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.hero_main p span {
+    color: green;
+}
+
+.hero_black{
+    background-color: black;
+    height: 80vh;
+    width: 100%;
+
+    position: absolute;
+    top: 0;
+
+    opacity: 0.3;
+
+}
